@@ -4,3 +4,7 @@ docs/hardware/drive-motor.md
 docs/hardware/rear-sprocket.md
 docs/CAD/STEP/desktop.ini
 docs/CAD/STL/desktop.ini
+
+# STM32CubeIDE build output (regenerated on every build)
+docs/STM32/Debug/
+docs/STM32/Release/

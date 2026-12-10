@@ -7,3 +7,14 @@ Abstract— This paper presents a modular, open-source robotic platform designed
 
 [Design and Development of a Modular Open-Source Platform for
 Two-Wheeled Self-Balancing Vehicles](docs/paper.pdf)
+
+## Repository contents
+
+- [`docs/paper.pdf`](docs/paper.pdf): the paper describing the platform
+- [`docs/bill_of_materials_base.md`](docs/bill_of_materials_base.md) and [`docs/bill_of_materials_full.md`](docs/bill_of_materials_full.md): parts lists for the base and full configurations
+- [`docs/CAD/`](docs/CAD): 3D-printed parts, as STEP (for editing) and STL (for printing)
+- [`docs/STM32/`](docs/STM32): STM32CubeIDE project for the STM32F411CE controller (USB CDC serial)
+
+## Building the firmware
+
+Open `docs/STM32` in STM32CubeIDE (*File → Import → Existing Projects into Workspace*) and build. The IDE generates the `Debug/` folder, so build output is not kept in the repository.
